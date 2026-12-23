@@ -11,6 +11,16 @@ It is built with [Dyad](https://help.juliahub.com/dyad), a modeling language
 where you describe physical parts and how they are wired together, and the Julia
 `ModelingToolkit` ecosystem solves for the behavior.
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/CoffeeMugDemo.git
+cd CoffeeMugDemo
+```
+
 ## The approach
 
 The espresso loses heat along four paths, each modeled as its own reusable
@@ -69,7 +79,7 @@ Two transient analyses are also defined:
 
 ### Getting started
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ### Running experiments
