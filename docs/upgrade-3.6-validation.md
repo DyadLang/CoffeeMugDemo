@@ -51,15 +51,13 @@ dyad-3.6.0. The documentation was not built.
 
 ## Reproduction
 
-From the repository root:
+From the standalone repository root, with `dyad-3.6.0` already installed:
 
 ```sh
-export JULIAUP_SERVER="https://juliahub.com/juliabin"
-export JULIAUP_DEPOT_PATH="$HOME/.julia/juliaup-depots/juliahub.com"
 export JULIA_NUM_THREADS=2 JULIA_NUM_PRECOMPILE_TASKS=2
-julia +dyad-3.6.0 --startup-file=no -O0 --project=CoffeeMugDemo -e 'using Pkg; Pkg.instantiate()'
-julia +dyad-3.6.0 --startup-file=no -O0 --project=CoffeeMugDemo CoffeeMugDemo/test/runtests.jl
-julia +dyad-3.6.0 --startup-file=no --project=CoffeeMugDemo/docs -e 'using Pkg; Pkg.instantiate()'
+julia +dyad-3.6.0 --startup-file=no -O0 --project=. -e 'using Pkg; Pkg.instantiate()'
+julia +dyad-3.6.0 --startup-file=no -O0 --project=. test/runtests.jl
+julia +dyad-3.6.0 --startup-file=no --project=docs -e 'using Pkg; Pkg.instantiate()'
 ```
 
 The 3.5 values came from running the same analyses in the 3.5 checkout with
